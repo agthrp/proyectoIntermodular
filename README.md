@@ -42,7 +42,7 @@ A continuación se detallan las acciones que puede realizar cada rol de usuario 
 
 ## 📐 3. Modelo entidad-relacion
 
-<img width="4227" height="8192" alt="diagramaE-R" src="https://github.com/user-attachments/assets/d5741a8b-d36d-4434-829f-8d8510aa5980" />
+<img width="4227" height="8192" alt="diagrama" src="https://github.com/user-attachments/assets/30b76edf-c35a-473c-8323-e6c9347c76f9" />
 
 
 ## 4. Vistas
